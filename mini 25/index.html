@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varejo Red - Compra Antecipada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mini<span>  25</span></h1>
+        <p>Sua compra antecipada com agilidade</p>
+    </header>
+
+    <main class="container">
+        <section class="delivery-options">
+            <h3>Como deseja receber seu pedido?</h3>
+            <div class="radio-group">
+                <label class="option-card">
+                    <input type="radio" name="metodo" value="entrega" checked>
+                    <div class="card-content">
+                        <span class="icon">🚚</span>
+                        <span>Entrega em Casa</span>
+                    </div>
+                </label>
+                <label class="option-card">
+                    <input type="radio" name="metodo" value="retirada">
+                    <div class="card-content">
+                        <span class="icon">🏪</span>
+                        <span>Retirar na Loja</span>
+                    </div>
+                </label>
+            </div>
+        </section>
+
+        <section class="store-selection">
+            <h3>Selecione a unidade para retirada:</h3>
+            <select id="lojas">
+                <option value="centro">Unidade Centro - Rua das Flores, 123</option>
+                <option value="norte">Unidade Norte - Shopping Plaza</option>
+                <option value="sul">Unidade Sul - Av. Beira Mar, 500</option>
+            </select>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Varejo Mini 25 - Sistema de Entregas</p>
+    </footer>
+
+</body>
+</html>

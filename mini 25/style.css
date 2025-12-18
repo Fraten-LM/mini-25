@@ -1,0 +1,171 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fdf2f2; /* Fundo levemente rosado para suavizar */
+    color: #333;
+}
+
+header {
+    background-color: #c0392b; /* Vermelho Escuro */
+    color: white;
+    padding: 2.5rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 span {
+    color: #ffcccc; /* Vermelho muito claro para o destaque */
+    font-weight: 300;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Opções de Entrega/Retirada */
+.delivery-options {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.delivery-options h3 {
+    color: #f80000;
+    margin-bottom: 1rem;
+}
+
+.radio-group {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.option-card {
+    cursor: pointer;
+    flex: 1;
+    max-width: 220px;
+}
+
+.option-card input {
+    display: none;
+}
+
+.card-content {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 2px solid #fee2e2;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Efeito de Seleção em Vermelho */
+.option-card input:checked + .card-content {
+    border-color: #e74c3c;
+    background-color: #fff5f5;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(231, 76, 60, 0.2);
+}
+
+.option-card input:checked + .card-content span {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Seleção de Loja */
+.store-selection {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 2.5rem;
+    border-left: 5px solid #e74c3c;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+select {
+    width: 100%;
+    padding: 1rem;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #fecaca;
+    font-size: 1rem;
+    outline: none;
+}
+
+select:focus {
+    border-color: #e74c3c;
+}
+
+/* Vitrine de Produtos */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.02);
+}
+
+.product-img {
+    height: 180px;
+    background-color: #fcebeb;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ff0000; /* Vermelho de preço */
+    margin: 12px 0;
+}
+
+.btn-buy {
+    background-color: #d83e2d;
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.btn-buy:hover {
+    background-color: #ff1900;
+}
+
+footer {
+    text-align: center;
+    padding: 3rem;
+    font-size: 0.9rem;
+    color: #991b1b;
+}
